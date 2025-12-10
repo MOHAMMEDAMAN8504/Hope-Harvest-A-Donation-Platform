@@ -33,5 +33,4 @@
     Open your browser and navigate to:
     `http://localhost/Hope-Harvest/mini/index.html`
 
-## 🤝 Contributing
-Contributions are welcome! Feel free to open issues or submit pull requests.
+
