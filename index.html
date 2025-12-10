@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>HOPE HARVEST</h1>
+            <p>Make a Difference<br>Your donation can change lives.</p>
+            <a href="#donation-form" class="cta-btn">Donate Now</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about">
+            <h2>Why Donate?</h2>
+            <p>Your contributions help us provide essential services to those in need. Join our mission to bring change.</p>
+            <h2>You Can Make a Difference</h2>
+            <p>Your support of our mission brings hope and help to families in need.<br>Every act of kindness has the power to transform lives. Donations are more than just financial contributions—they are an expression of hope and compassion. When you donate, you help provide essential resources to those in need, whether it’s food, shelter, education, or healthcare.
+
+                Your generosity can bring a smile to a child’s face, provide comfort to the elderly, and empower underprivileged communities to thrive. Small contributions add up to create a significant impact. For those living in crisis, every rupee counts.
+                
+                Donations also inspire others to take action, creating a ripple effect of positive change. By giving, you become part of a global effort to build a kinder, more inclusive world.
+                
+                You may not witness the immediate results of your contribution, but rest assured, you are leaving a lasting legacy of care and support. Whether it’s for disaster relief, education programs, or community development, your donation drives progress.
+                
+                The act of giving enriches not only the recipient’s life but also your own. It connects you to humanity, fostering empathy and a sense of purpose.
+                
+                Today, you can take a step towards a brighter future by choosing to give. No matter how big or small, your donation makes a difference. Together, we can create a world where hope shines in every corner.
+                
+                Join hands with others who care—because change begins with you.</p>
+        </section>
+
+        <section id="donation-form" class="donation-form">
+            <h2>Donation Form</h2>
+            <form action="process_donation.php" method="POST">
+                <label for="amount">Donation Amount (₹):</label>
+                <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+
+                <label for="category">Choose a Cause:</label>
+                <select id="category" name="category" required>
+                    <option value="education">Education</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="environment">Environment</option>
+                </select>
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <button type="submit">Submit & Donate</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Donation Platform. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
